@@ -17,8 +17,8 @@
 | Link  | Information  |
 | :--:  | :--:  |
 | [Creating Features](https://github.com/proxikal/ValheimX/wiki/CreateFeature)  | Learn how to create your own feature.  |
-| [VXFramework](https://github.com/proxikal/ValheimX/wiki/CreatePlugin)  | Learn how to write a plugin for ValheimX with the Built in Framework.  |
-| [Code Snippets](https://github.com/proxikal/ValheimX/wiki/API)  | Create and Manage Code snippets for Chat Bot, Features or Actions  |
+| [VXFramework](https://github.com/proxikal/ValheimX/wiki/VXFramework)  | Learn how to write a plugin for ValheimX with the Built in Framework.  |
+| [Code Snippets](https://github.com/proxikal/ValheimX/wiki/Snippets)  | Create and Manage Code snippets for Chat Bot, Features and Actions  |
   
   
 ## Dependencies & their differences.
