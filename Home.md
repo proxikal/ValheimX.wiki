@@ -17,8 +17,8 @@
 | Link  | Information  |
 | :--:  | :--:  |
 | [Creating Features](https://github.com/proxikal/ValheimX/wiki/CreateFeature)  | Learn how to create your own feature.  |
-| [Creating Plugins](https://github.com/proxikal/ValheimX/wiki/CreatePlugin)  | Learn how to write a plugin.  |
-| [Plugin API](https://github.com/proxikal/ValheimX/wiki/API)  | A List of everything you can manipulate in ValheimX with your plugin.  |
+| [VXFramework](https://github.com/proxikal/ValheimX/wiki/CreatePlugin)  | Learn how to write a plugin for ValheimX with the Built in Framework.  |
+| [Code Snippets](https://github.com/proxikal/ValheimX/wiki/API)  | Create and Manage Code snippets for Chat Bot, Features or Actions  |
   
   
 ## Dependencies & their differences.
@@ -32,13 +32,13 @@ Depending on what you're building is to know where you need to put any special d
 your feature or plugin may use. Let's go over the two different types of dependencies 
 
 ## Runtime Dependencies.
-This means Plugins, All plugins are initiated when you open ValheimX.  
+This means Plugins Dependencies, All plugins are initiated when you open ValheimX.  
 That means all of your special plugin Dependencies need to be initiated  
 when ValheimX opens up. All of these dependencies are placed in  
 `ValheimX/Managed/core/libs/`  
   
 ## Compiling Dependencies.
 This is your Features. ValheimX has no connection to any of these dependencies  
-these dependencies will be appended directly to the users mod when Compiling.  
+these will be appended directly to the users mod when Compiling.  
 All of these dependencies are placed in `ValheimX/Managed/references/` and DO NOT affect Runtime.  
 
